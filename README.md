@@ -12,11 +12,13 @@ Full-stack developer and Computer Science student at UFCG, Brazil.
 
 ## About me
 
-- 🎓 Studying Computer Science at Universidade Federal de Campina Grande (UFCG).
-- 💻 Building useful software and learning by shipping personal projects.
-- 🛠️ Focused on full-stack development, backend services, and developer tools.
-- 🔬 Researching software engineering as an R&D scholarship holder in UFCG's partnership with VTEX.
-- 🦀 Exploring Rust and running a home lab for my own services.
+I love building software end to end, from the interface to the API and the cloud it runs on. At home I run a small server for the services I use every day.
+
+- Studying Computer Science at Universidade Federal de Campina Grande (UFCG).
+- Trying new tools and ideas in personal projects and experiments.
+- Most interested in full-stack development, backend services, and developer tools.
+- Contributing to UFCG's R&D projects in partnership with VTEX.
+- Learning Rust by building the API that runs on my home server.
 
 ## Projects
 
@@ -53,4 +55,4 @@ An API and [web client](https://github.com/JRamonAlves/rhs-web) that list my hom
 
 ---
 
-<p align="center">Thanks for stopping by! Feel free to explore my projects or say hello. 👋</p>
+<p align="center">Thanks for stopping by! Feel free to explore my projects or say hello.</p>
