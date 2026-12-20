@@ -18,29 +18,17 @@
 
 ## 🚀 Featured projects
 
-### 🎁 [Mimo Secreto](https://www.mimosecreto.app) · live
+### 🎁 [Mimo Secreto](https://www.mimosecreto.app)
 
-A public web app for private Secret Santa exchanges among friends and families, used by real users. I own both the frontend and the backend.
+A live app for private Secret Santa exchanges, used by real users, with a React frontend and a NestJS and PostgreSQL API on Google Cloud.
 
-- React, TypeScript, and Vite frontend in English and Portuguese; NestJS and PostgreSQL API with Drizzle migrations.
-- The draw shuffles members with Fisher–Yates and `crypto.randomInt` into a single gift cycle, and database constraints block self-assignment and repeated recipients.
-- Transactions, row locks, ETags, and idempotency records keep concurrent changes safe; Argon2id passwords, hashed sessions, and CSRF checks protect accounts.
-- Terraform provisions Cloud Run, Cloud Scheduler, Secret Manager, and Artifact Registry on Google Cloud, and GitHub Actions deploys through keyless Workload Identity Federation.
+### 🎬 [GoAnime Web](https://github.com/JRamonAlves/goanime-web)
 
-The source code is private while I prepare it for publication.
-
-### 🎬 [GoAnime Web](https://github.com/JRamonAlves/goanime-web) · open source
-
-A self-hosted web interface and service for GoAnime, an open-source Go tool by another author. Search titles, pick a season and episodes, and queue downloads that land in a library organized for Jellyfin. It runs in my home lab every day.
-
-- Go bridge CLI over GoAnime's library, with a JSON and NDJSON progress contract and cancellation that removes partial files.
-- Node.js, Hono, and Zod server with a persistent job queue: retries, pause and resume, and recovery after a restart. `ffprobe` validates each file before it enters the library, and Jellyfin refreshes after each download.
-- React 19, TanStack Query, and Tailwind CSS interface with light and dark themes and a phone layout.
-- One multi-stage Docker image. GitHub Actions runs lint and the Vitest and Go test suites on every pull request and publishes the image to Docker Hub on each merge.
+An open-source web interface for the GoAnime tool that queues downloads into a Jellyfin library, built with Go, Hono, React, and Docker.
 
 ### 🏠 [RHS, Ramon Home Server](https://github.com/JRamonAlves/rhs-rust)
 
-A Rust and Axum API, with Redis storage and generated OpenAPI documentation, that lists my home-lab services and shares text between my devices over a private Tailscale network. [rhs-web](https://github.com/JRamonAlves/rhs-web) is its React and TypeScript client.
+A Rust and Axum API with a [React client](https://github.com/JRamonAlves/rhs-web) that lists my home-lab services and shares text between my devices over Tailscale.
 
 ## 💻 Technologies
 
@@ -63,7 +51,7 @@ A Rust and Axum API, with Redis storage and generated OpenAPI documentation, tha
 
 ## 🛠️ Also on GitHub
 
-- [skills](https://github.com/JRamonAlves/skills): my configuration for agent-assisted development. I select and adapt skills and build shell installers and Git hooks to keep them synchronized. Bundled skills include work from Matt Pocock and Vercel.
+- [skills](https://github.com/JRamonAlves/skills): my agent-assisted development setup, with adapted skills, a shell installer, and Git hooks that keep them in sync.
 
 ---
 
