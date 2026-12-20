@@ -10,7 +10,13 @@ Full-stack developer and Computer Science student at UFCG, Brazil.
 
 </div>
 
-I build products end to end, from the interface to the API and the cloud it runs on. I work with AI agents under my direction: I make the product and architecture decisions, write the issues the agents implement, and read the code of every pull request before it merges. At home I run a small server for the services I use every day.
+## About me
+
+- 🎓 Studying Computer Science at Universidade Federal de Campina Grande (UFCG).
+- 💻 Building useful software and learning by shipping personal projects.
+- 🛠️ Focused on full-stack development, backend services, and developer tools.
+- 🔬 Researching software engineering as an R&D scholarship holder in UFCG's partnership with VTEX.
+- 🦀 Exploring Rust and running a home lab for my own services.
 
 ## Projects
 
@@ -25,10 +31,6 @@ A web interface for the GoAnime tool that queues downloads into a Jellyfin libra
 **[RHS, Ramon Home Server](https://github.com/JRamonAlves/rhs-rust)**<br>
 An API and [web client](https://github.com/JRamonAlves/rhs-web) that list my home-lab services and share text between my devices over Tailscale.<br>
 <sub>Rust · Axum · Redis · React</sub>
-
-**[skills](https://github.com/JRamonAlves/skills)**<br>
-My agent-assisted development setup, with adapted skills, a shell installer, and Git hooks that keep them in sync.<br>
-<sub>Shell · Git hooks</sub>
 
 ## Technologies
 
