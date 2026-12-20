@@ -13,8 +13,6 @@
 ## 🌱 About me
 
 - 🎓 Computer Science student at the Federal University of Campina Grande (UFCG).
-- 🔬 Software Engineering R&D scholarship holder in the UFCG and VTEX partnership since 2024, researching AI code review and developer tooling.
-- 🚀 Co-founder responsible for product and technology at Plantão em Dia, an early-stage startup.
 - 🤖 I build with AI agents under my direction: I make the product and architecture decisions, write the issues the agents implement, and read the code of every pull request before merging.
 - 🏠 I run a home lab with Docker Compose, Caddy, and Tailscale for the services I use every day.
 
@@ -44,29 +42,10 @@ A self-hosted web interface and service for GoAnime, an open-source Go tool by a
 
 A Rust and Axum API, with Redis storage and generated OpenAPI documentation, that lists my home-lab services and shares text between my devices over a private Tailscale network. [rhs-web](https://github.com/JRamonAlves/rhs-web) is its React and TypeScript client.
 
-### 🩺 Plantão em Dia · in development
-
-A mobile app and API that help on-call doctors track their shift schedule and how much each shift should pay.
-
-- Expo and React Native app for Android and iOS, with TanStack Query over a client generated from the API contract.
-- TypeScript, Bun, and Hono API designed contract-first with OpenAPI 3.1 (51 operations), PostgreSQL with Drizzle, and a staging deployment on Cloudflare Workers.
-- The session-token protocol is specified and checked with TLA+.
-
-The source code is private.
-
-## 🔬 R&D at UFCG and VTEX
-
-Scholarship-supported research, 20 hours a week, in a 10-person team.
-
-- **VSentinel**: an internal platform where people evaluate which deliberately injected bugs each AI code-review tool finds. I built the GitHub OAuth authentication, the review-listing API, and the deployment pipeline. Across 12 open-source repositories with 96 injected bugs, the best of 5 tools found 74% of them (recall only).
-- **PR auto-fix agent**: research on whether an AI agent can fix a comment from an automated code reviewer without human supervision. I wrote the Python experiment that runs Cursor CLI, Claude Code, and mini-swe-agent on 37 real review comments, 333 runs per round, and compares each change with the fix that was actually merged.
-- **Shoreline Charts**: a React and Apache ECharts research prototype for VTEX's design system, where I owned the custom legend system.
-
 ## 💻 Technologies
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
