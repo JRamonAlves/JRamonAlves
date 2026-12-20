@@ -12,13 +12,9 @@ Full-stack developer and Computer Science student at UFCG, Brazil.
 
 ## About me
 
-I love building software end to end, from the interface to the API and the cloud it runs on. At home I run a small server for the services I use every day.
+I love building software end to end, from the interface to the API and the cloud it runs on. I study Computer Science at Universidade Federal de Campina Grande (UFCG) and contribute to its R&D projects in partnership with VTEX.
 
-- Studying Computer Science at Universidade Federal de Campina Grande (UFCG).
-- Trying new tools and ideas in personal projects and experiments.
-- Most interested in full-stack development, backend services, and developer tools.
-- Contributing to UFCG's R&D projects in partnership with VTEX.
-- Learning Rust by building the API that runs on my home server.
+Outside of that, I try new tools and ideas in personal projects, mostly around full-stack development, backend services, and developer tools. At home I run a small server for the services I use every day, and I'm learning Rust by building the API that runs on it.
 
 ## Projects
 
