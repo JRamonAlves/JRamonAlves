@@ -48,3 +48,7 @@ My agent-assisted development setup, with adapted skills, a shell installer, and
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+<p align="center">Thanks for stopping by! Feel free to explore my projects or say hello. 👋</p>
