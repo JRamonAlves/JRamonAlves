@@ -19,7 +19,7 @@ Outside of that, I try new tools and ideas in personal projects, mostly around f
 ## Projects
 
 **[Mimo Secreto](https://www.mimosecreto.app)** · live<br>
-Private Secret Santa exchanges for friends and families, used by real users.<br>
+Private Secret Santa exchanges for groups, used by real users.<br>
 <sub>React · NestJS · PostgreSQL · Terraform · Google Cloud</sub>
 
 **[GoAnime Web](https://github.com/JRamonAlves/goanime-web)** · open source<br>
