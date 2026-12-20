@@ -23,7 +23,7 @@ Private Secret Santa exchanges for groups, used by real users.<br>
 <sub>React · NestJS · PostgreSQL · Terraform · Google Cloud</sub>
 
 **[GoAnime Web](https://github.com/JRamonAlves/goanime-web)** · open source<br>
-A web interface for the GoAnime tool that queues downloads into a Jellyfin library.<br>
+A web interface for the GoAnime tool that queues downloads.<br>
 <sub>Go · Hono · React · Docker · GitHub Actions</sub>
 
 **[RHS, Ramon Home Server](https://github.com/JRamonAlves/rhs-rust)**<br>
